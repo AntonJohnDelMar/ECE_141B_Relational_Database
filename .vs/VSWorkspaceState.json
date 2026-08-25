@@ -1,0 +1,22 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "out\\build\\x64-Debug",
+      "out\\install\\x64-Debug"
+    ]
+  },
+  "ExpandedNodes": [
+    "",
+    "\\include",
+    "\\include\\commands",
+    "\\include\\commands\\basic",
+    "\\include\\commands\\database",
+    "\\include\\commands\\sql",
+    "\\include\\database",
+    "\\include\\misc",
+    "\\src",
+    "\\src\\storage"
+  ],
+  "SelectedNode": "\\src\\storage\\Tokenizer.cpp",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,23 @@
+{
+  "team": {
+    "name": "",
+    "members": [
+      {
+        "name": "",
+        "email": "",
+        "pid": "",
+        "os": ""
+      },
+      {
+        "name": "",
+        "email": "",
+        "pid": "",
+        "os": ""
+      }
+
+    ]
+  },
+  "project": {
+    "github_project_url": ""
+  }
+}
